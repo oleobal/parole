@@ -1,34 +1,34 @@
 <script lang="ts">
   import { timers } from "../state.svelte";
   import { localize } from "../locales";
-  import { pauseIcon, playIcon } from "../icons";
-  
-  let { timerId, onclick } = $props()
+  import { icon } from "../icons";
+
+  let { timerId, onclick } = $props();
 </script>
 
 <button
-  onclick={onclick}
+  {onclick}
   class="timer-button"
   class:redTimerButton={timers.data[timerId].status}
-  title={localize(timers.data[timerId].status?"stopTimer":"startTimer")}
+  title={localize(timers.data[timerId].status ? "stopTimer" : "startTimer")}
 >
   {#if timers.data[timerId].status}
-    {@html pauseIcon}
+    {@html icon("pause", "2px")}
   {:else}
-    {@html playIcon}
+    {@html icon("play")}
   {/if}
 </button>
-  
+
 <style>
   .timer-button {
     margin: 10px 0;
     height: 4em;
-    
+
     flex: none;
     aspect-ratio: 1 / 1;
-    padding: calc(4em * 0.10);
+    padding: calc(4em * 0.1);
   }
-  
+
   .redTimerButton {
     background-color: #f00;
     color: white;

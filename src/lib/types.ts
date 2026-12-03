@@ -1,25 +1,25 @@
 export interface TimerCollection {
-  ids: number[],
+  ids: number[];
   data: {
     [key: number]: {
-      name: string,
-      time: number,
-      status: boolean, /* true: on, false: off */
+      name: string;
+      time: number;
+      status: boolean; /* true: on, false: off */
       internal: {
-        time: number, /* internal count of total time measured */
-        latestTurnOn: number | null, /* timestamp */
+        time: number; /* internal count of total time measured */
+        latestTurnOn: number | null; /* timestamp */
         defaultName: {
-          key: string,
-          originalLocale: string,
-        }
-      }
-    }
-  }
+          key: string;
+          originalLocale: string;
+        };
+      };
+    };
+  };
 }
 
 export interface TimersExport {
-    timers: TimerCollection,
-    meta: {
-        timeFrozen: number,
-    },
+  timers: TimerCollection;
+  meta: {
+    timeFrozen: number;
+  };
 }

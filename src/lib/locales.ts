@@ -4,136 +4,136 @@ import { trimMargin, capitalize } from "./util";
 
 export const choices = ["en", "fr"];
 
-export const text : {[key: string] : {[key: string] : string}} = {
-	paroleLogo : {
-		br: "gomz",
-		ca: "parla",
-		de: "sprache",
-		en: "speech",
-		eu: "hizkera", // basque
-		eo: "parolado",
-		fi: "puhe",
-		fr: "parole",
-		id: "tutur",
-		ja: "げんぎょ",
-		la: "dicendus",
-		ru: "речь",
-		uk: "слово",
-		zh: "言語",
-	},
-	speakingTime : {
-		en: "speaking time",
-		fr: "temps de parole"
-	},
-	settings : {
-		en: "settings",
-		fr: "réglages"
-	},
-	share: {
-		en: "share",
-		fr: "partager",
-	},
-	download: {
-		en: "download",
-		fr: "télécharger",
-	},
-	help: {
-		en: "help",
-		fr: "aide"
-	},
-	language : {
-		en: "language",
-		fr: "langue"
-	},
-	close : {
-		en: "close",
-		fr: "fermer"
-	},
-	copy : {
-		en: "copy",
-		fr: "copier"
-	},
-	generate : {
-		en: "generate",
-		fr: "générer"
-	},
-	reset : {
-		en: "reset",
-		fr: "reset"
-	},
-	
-	name : {
-		en: "name",
-		fr: "nom",
-	},
-	percentage : {
-		en: "percentage",
-		fr: "pourcentage",
-	},
-	
-	multipleSpeakers : {
-		en: "multiple speakers can talk at once",
-		fr: "plusieurs personnes peuvent parler à la fois"
-	},
-	resetAllTimers : {
-		en: "reset all timers",
-		fr: "remettre tous les chronos à zéro"
-	},
-	resetAllTimersAreYouSure : {
-		en: "Are you sure? All timers will be reset to zero.",
-		fr: "Etes-vous certain·e ? Tous les chronos reviendront à zéro."
-	},
-	enableAnimations: {
-		en: "Enable visual animations",
-		fr: "Activer les animations visuelles",
-	},
-	
-	timersURL : {
-		en: "the URL to this page, with all names and times recorded",
-		fr: "l'adresse de cette page, avec tous les noms et les temps enregistrés"
-	},
-	
-	keyboardShortcut : {
-		en: "keyboard shortcut",
-		fr: "raccourci clavier"
-	},
-	deleteTimer : {
-		en: "delete the timer",
-		fr: "supprimer le chrono"
-	},
-	startTimer: {
-		en: "start the timer",
-		fr: "démarrer le chrono"
-	},
-	stopTimer: {
-		en: "stop the timer",
-		fr: "arrêter le chrono"
-	},
-	addTimer: {
-		en: "add a timer",
-		fr: "ajouter un chrono"
-	},
-	men: {
-		en: "men",
-		fr: "hommes"
-	},
-	women: {
-		en: "women",
-		fr: "femmes"
-	},
-	genderMinorities: {
-		en: "gender minorities",
-		fr: "minorités de genre"
-	},
-	participant: {
-		en: "participant",
-		fr: "participant"
-	}
-}
+export const text: { [key: string]: { [key: string]: string } } = {
+  paroleLogo: {
+    br: "gomz",
+    ca: "parla",
+    de: "sprache",
+    en: "speech",
+    eu: "hizkera", // basque
+    eo: "parolado",
+    fi: "puhe",
+    fr: "parole",
+    id: "tutur",
+    ja: "げんぎょ",
+    la: "dicendus",
+    ru: "речь",
+    uk: "слово",
+    zh: "言語",
+  },
+  speakingTime: {
+    en: "speaking time",
+    fr: "temps de parole",
+  },
+  settings: {
+    en: "settings",
+    fr: "réglages",
+  },
+  share: {
+    en: "share",
+    fr: "partager",
+  },
+  download: {
+    en: "download",
+    fr: "télécharger",
+  },
+  help: {
+    en: "help",
+    fr: "aide",
+  },
+  language: {
+    en: "language",
+    fr: "langue",
+  },
+  close: {
+    en: "close",
+    fr: "fermer",
+  },
+  copy: {
+    en: "copy",
+    fr: "copier",
+  },
+  generate: {
+    en: "generate",
+    fr: "générer",
+  },
+  reset: {
+    en: "reset",
+    fr: "reset",
+  },
 
-export const markdownText : {[key: string] : {[key: string] : string}} = {
-	helpText : {
-		en: trimMargin(`
+  name: {
+    en: "name",
+    fr: "nom",
+  },
+  percentage: {
+    en: "percentage",
+    fr: "pourcentage",
+  },
+
+  multipleSpeakers: {
+    en: "multiple speakers can talk at once",
+    fr: "plusieurs personnes peuvent parler à la fois",
+  },
+  resetAllTimers: {
+    en: "reset all timers",
+    fr: "remettre tous les chronos à zéro",
+  },
+  resetAllTimersAreYouSure: {
+    en: "Are you sure? All timers will be reset to zero.",
+    fr: "Etes-vous certain·e ? Tous les chronos reviendront à zéro.",
+  },
+  enableAnimations: {
+    en: "Enable visual animations",
+    fr: "Activer les animations visuelles",
+  },
+
+  timersURL: {
+    en: "the URL to this page, with all names and times recorded",
+    fr: "l'adresse de cette page, avec tous les noms et les temps enregistrés",
+  },
+
+  keyboardShortcut: {
+    en: "keyboard shortcut",
+    fr: "raccourci clavier",
+  },
+  deleteTimer: {
+    en: "delete the timer",
+    fr: "supprimer le chrono",
+  },
+  startTimer: {
+    en: "start the timer",
+    fr: "démarrer le chrono",
+  },
+  stopTimer: {
+    en: "stop the timer",
+    fr: "arrêter le chrono",
+  },
+  addTimer: {
+    en: "add a timer",
+    fr: "ajouter un chrono",
+  },
+  men: {
+    en: "men",
+    fr: "hommes",
+  },
+  women: {
+    en: "women",
+    fr: "femmes",
+  },
+  genderMinorities: {
+    en: "gender minorities",
+    fr: "minorités de genre",
+  },
+  participant: {
+    en: "participant",
+    fr: "participant",
+  },
+};
+
+export const markdownText: { [key: string]: { [key: string]: string } } = {
+  helpText: {
+    en: trimMargin(`
 		## What is this app?
 		
 		This is a tool to measure how long different groups of people speak in a meeting.
@@ -158,14 +158,14 @@ export const markdownText : {[key: string] : {[key: string] : string}} = {
 		
 		The "share" button allows saving the timers & times, and sending them to others.
 		
-		## About this app
+		## About this apps
 		
-		All rights reserved, sorry.
+		All rights reserved.
 		
 		Development: https://github.com/oleobal/parole
 		`),
-		
-		fr: trimMargin(`
+
+    fr: trimMargin(`
 		## Qu'est-ce que cette appli?
 		
 		C'est un outil pour mesurer le temps de parole de différents groupes de gens dans une réunion.
@@ -190,21 +190,25 @@ export const markdownText : {[key: string] : {[key: string] : string}} = {
 
 		## À propos de cette appli
 		
-		Tous droits réservés, désolé.
+		Tous droits réservés.
 
 		Développement: https://github.com/oleobal/parole
-		`)
-	},
+		`),
+  },
+};
+
+export function localize(
+  key: string,
+  doCapitalize: boolean = true,
+  locale: string | null = null,
+): string {
+  if (!locale) {
+    locale = appSettings.locale;
+  }
+  const str = text[key][String(locale)];
+  return doCapitalize ? capitalize(str) : str;
 }
 
-export function localize(key: string, doCapitalize:boolean = true, locale: string | null = null) : string {
-	if (!locale) {
-		locale = appSettings.locale
-	}
-	const str = text[key][String(locale)]
-	return doCapitalize?capitalize(str):str;
-}
-
-export function localizedMarkdown(key: string) : string {
-	return String(marked.parse(markdownText[key][appSettings.locale]));
+export function localizedMarkdown(key: string): string {
+  return String(marked.parse(markdownText[key][appSettings.locale]));
 }

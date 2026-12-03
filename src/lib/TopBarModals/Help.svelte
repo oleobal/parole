@@ -1,21 +1,19 @@
 <script lang="ts">
-  import Button from '../elements/Button.svelte';
-import { localize, localizedMarkdown } from '../locales';
-  
-  
+  import Button from "../elements/Button.svelte";
+  import { localize, localizedMarkdown } from "../locales";
+
   const {
     // provided by <Modals />
     isOpen,
     close,
-  } = $props()
+  } = $props();
 </script>
 
 {#if isOpen}
   <div role="dialog" class="modal">
     <div class="contents">
-      
       {@html localizedMarkdown("helpText")}
-      
+
       <div class="actions">
         <Button onclick={() => close()} contents={localize("close")} />
       </div>
@@ -34,6 +32,7 @@ import { localize, localizedMarkdown } from '../locales';
     justify-content: center;
     align-items: center;
 
+    z-index: 101;
     /* allow click-through to backdrop */
     pointer-events: none;
   }
@@ -53,7 +52,7 @@ import { localize, localizedMarkdown } from '../locales';
     overflow-y: scroll;
   }
 
-  .contents :global(p) { text-align: justify; }
-
-
+  .contents :global(p) {
+    text-align: justify;
+  }
 </style>
